@@ -1,0 +1,6 @@
+.item{border-bottom:1px solid #E2E3E0;padding:10px 0}
+.desk button.no{background:#FFDAD6;color:#93000A}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #E2E3E0;white-space:nowrap}
+th{font-size:.75rem;text-transform:uppercase;color:#707974}

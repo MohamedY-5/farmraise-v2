@@ -1,0 +1,12 @@
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+.desk .payout{display:block;width:100%;background:none;color:inherit;text-align:left;padding:8px 0;border-bottom:1px solid #E2E3E0;border-radius:0}
+.payout .row{margin:0 0 6px}
+.duo{display:flex;height:10px;background:#EDEEEB}.duo i:first-child{background:#003629}.duo i+i{background:#D97707}
+.tag{display:inline-block;padding:2px 8px;margin-bottom:8px;border-radius:4px;background:#EDEEEB;font-size:.75rem;text-transform:capitalize}
+.tag.low{background:#DCFCE7;color:#14532D}.tag.medium{background:#FEF3C7;color:#78350F}.tag.high{background:#FFDAD6;color:#93000A}
+@media(max-width:900px){
+  .inv aside{flex-direction:row;overflow-x:auto;align-items:center;position:sticky;top:0;z-index:2;padding:8px;border-bottom:1px solid #C0C9C3}
+  .inv aside small{display:none}
+  .inv aside button,.inv aside b{white-space:nowrap}
+  .inv aside .out{margin:0}
+}
