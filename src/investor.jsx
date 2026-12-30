@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { db, le, run, values } from './db'
 import { Market, Profile } from './market'
-import './farmer.css'
+import './Farmer.css'
 import './investor.css'
 import './admin.css'
 import { FarmChart } from './supplies'
