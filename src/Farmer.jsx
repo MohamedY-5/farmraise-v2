@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { db, le, run, values } from './db'
 import { Verify } from './extras'
 import { Market, Profile } from './market'
-import './farmer.css'
+import './Farmer.css'
 import './admin.css'
 import { Supplies } from './supplies'
 
